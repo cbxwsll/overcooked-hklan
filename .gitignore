@@ -1,0 +1,17 @@
+# Build output / assembled packages
+build/
+dist/
+release/
+payload/
+state/
+*.dll
+*.exe
+*.zip
+*.pdb
+
+# Node
+relay/node_modules/
+
+# Logs and local config
+*.log
+launch.ini

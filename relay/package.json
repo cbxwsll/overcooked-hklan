@@ -1,0 +1,14 @@
+{
+  "name": "overcooked-hklan-relay",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WebSocket input relay for the Overcooked HKLAN mod",
+  "main": "relay.js",
+  "scripts": {
+    "start": "node relay.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "license": "MIT"
+}

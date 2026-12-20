@@ -1,0 +1,6 @@
+# Copy to %LOCALAPPDATA%\HKLAN\launch.ini, or let the launcher write it.
+Room=HKLAN1
+Player=1
+WsUrl=ws://127.0.0.1:39878/ws/input
+BridgePort=39880
+PluginPort=39881
